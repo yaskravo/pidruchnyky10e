@@ -521,14 +521,12 @@
 
   /* плашка про збереження */
   .storage {
-    display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px;
+    display: flex; gap: 10px; align-items: center; padding: 12px 16px;
     border-radius: var(--radius-ui); background: var(--seg-bg); color: var(--ink-soft);
     font-size: calc(14px * var(--scale)); line-height: 1.45;
   }
-  .storage svg.i { font-size: 22px; color: var(--accent); margin-top: 1px; }
+  .storage svg.i { font-size: 20px; color: var(--accent); }
   .storage p { margin: 0; }
-  .storage p + p { margin-top: 6px; }
-  .storage b { color: var(--ink); }
 
   .done {
     min-height: 58px; border-radius: var(--radius-ui); border: 0; background: var(--accent); color: #fff;
@@ -636,7 +634,7 @@
         <h2>Технології</h2>
         <span class="go" aria-hidden="true"><svg class="i"><use href="#i-open"/></svg></span>
       </a></li>
-      <li style="--n:3"><a class="book b-lit" href="https://drive.google.com/file/d/1RZZprIbth1i1Rc1oAkR9rO6a0TJO05Tw/view" target="_blank" rel="noopener">
+      <li style="--n:3"><a class="book b-lit" href="https://drive.google.com/file/d/1R8HY1owIrrKdRnNafd-NQ2RoW7caHNMD/view?usp=sharing" target="_blank" rel="noopener">
         <span class="tile"><svg class="i"><use href="#i-lit"/></svg></span>
         <h2>Література</h2>
         <span class="go" aria-hidden="true"><svg class="i"><use href="#i-open"/></svg></span>
@@ -759,10 +757,7 @@
 
     <div class="storage">
       <svg class="i"><use href="#i-save"/></svg>
-      <div>
-        <p><b>Налаштування зберігаються тільки в цьому браузері на цьому пристрої.</b> На іншому телефоні чи комп'ютері їх доведеться виставити заново.</p>
-        <p>Вони зітруться, якщо очистити «файли cookie та дані сайтів» або відкрити сайт в режимі інкогніто. Звичайне очищення кешу (картинок і файлів) їх не зачіпає. У Safari на iPhone та iPad дані можуть зникнути, якщо не заходити на сайт 7 днів. Щоб цього не було, додайте сайт на головний екран.</p>
-      </div>
+      <p>Налаштування зберігаються тільки на цьому пристрої.</p>
     </div>
 
     <button class="done" type="submit">Готово</button>
